@@ -35,8 +35,8 @@ sequences, latency, faults, templating and proxying.
 ![Conditional rules for a Get order endpoint, with endpoints grouped in an Orders folder](docs/screenshots/conditional-rules-folders.png)
 *Conditional rules on a Get order endpoint, with endpoints grouped in an Orders folder.*
 
-![Live requests list showing four GET requests that returned 404 with a no match label](docs/screenshots/live-requests.png)
-*The Live requests view: four GET requests answered with 404 and a "no match" label.*
+![Import from Postman dialog showing 4 endpoints, 1 folder and 4 saved examples ready to import](docs/screenshots/postman-import-dialog.png)
+*The Import from Postman dialog: 4 endpoints, 1 folder and 4 saved examples found, with Import into set to a new project.*
 
 ![The Graphite theme with the server running](docs/screenshots/graphite-theme.png)
 *The Graphite dark theme with the server running.*
