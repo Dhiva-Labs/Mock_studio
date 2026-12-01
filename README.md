@@ -12,6 +12,15 @@ endpoints visually, hit **Start**, and any client — your apps, browsers,
 emulators, phones on the same Wi-Fi, or webhook providers over a public tunnel —
 gets realistic mock responses.
 
+![Mock Studio with the server running and four endpoints listed](docs/screenshots/endpoint-editor-running.png)
+
+```sh
+sudo snap install mockstudio
+```
+
+Other packages (deb, rpm, Arch, AppImage, Flatpak, Windows) are in [Install](#install) below.
+**Demo video:** [Mock Studio: Design a Mock API Server Visually](https://www.youtube.com/watch?v=EUTeKfZnq5U)
+
 **Documentation:** step-by-step guides at [learn.dhivalabs.com](https://learn.dhivalabs.com/mock-studio/): [install](https://learn.dhivalabs.com/mock-studio/install) · [beginner guide](https://learn.dhivalabs.com/mock-studio/first-mock) · [troubleshooting](https://learn.dhivalabs.com/mock-studio/troubleshooting). New to the topic? Try the [APIs and testing](https://learn.dhivalabs.com/tracks/apis/) and [Networking and SSH](https://learn.dhivalabs.com/tracks/networking/) learning tracks.
 
 Built for two audiences at once: a complete beginner can build a working mock
@@ -19,6 +28,20 @@ API from templates in a minute, while an expert gets precise control over rules,
 sequences, latency, faults, templating and proxying.
 
 ## Highlights
+
+<details open>
+<summary>More screenshots</summary>
+
+![Conditional rules for a Get order endpoint, with endpoints grouped in an Orders folder](docs/screenshots/conditional-rules-folders.png)
+*Conditional rules on a Get order endpoint, with endpoints grouped in an Orders folder.*
+
+![Import from Postman dialog showing 4 endpoints, 1 folder and 4 saved examples ready to import](docs/screenshots/postman-import-dialog.png)
+*The Import from Postman dialog: 4 endpoints, 1 folder and 4 saved examples found, with Import into set to a new project.*
+
+![The Graphite theme with the server running](docs/screenshots/graphite-theme.png)
+*The Graphite dark theme with the server running.*
+
+</details>
 
 - **Visual endpoint editor** — method, path templates (`/users/:id`, `/files/*`,
   `/assets/**`), status, headers, and JSON/text/HTML/XML bodies.
